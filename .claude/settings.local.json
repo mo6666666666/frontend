@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:minimax-algeng-chat-tts.oss-cn-wulanchabu.aliyuncs.com)",
+      "Read(//c/Users/莫sir/OneDrive/**)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma:*)",
+      "Bash(npm run:*)",
+      "Bash(node test-encryption.js)",
+      "Bash(netstat -ano)",
+      "Bash(findstr :3002)",
+      "Bash(taskkill /PID 35664 /F)",
+      "Bash(powershell \"Stop-Process -Id 35664 -Force\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3002)",
+      "Bash(curl -s -X POST http://localhost:8080/api/chat/message -H \"Content-Type: application/json\" -d \"{\\\\\"conversationId\\\\\":\\\\\"test\\\\\",\\\\\"content\\\\\":\\\\\"Hello\\\\\"}\" -w \"\\\\n%{http_code}\\\\n\")",
+      "Bash(curl -s -X POST http://localhost:3002/api/chat/message -H \"Content-Type: application/json\" -d \"{\\\\\"conversationId\\\\\":\\\\\"test\\\\\",\\\\\"content\\\\\":\\\\\"Hello\\\\\"}\" -w \"\\\\n%{http_code}\\\\n\")"
+    ]
+  }
+}

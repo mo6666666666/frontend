@@ -1,0 +1,13 @@
+.theme-light {
+  --bg: #f2f3f7;
+  --layer-1: #ffffff;
+  --layer-2: #fafbff;
+  --layer-3: #f5f7ff;
+  --layer-4: #eff3ff;
+  --panel: var(--layer-1);
+  --panel-2: var(--layer-2);
+  --text: #1f2745;
+  --muted: #5f6787;
+  --primary: #355bff;
+  --border: rgba(31, 39, 69, 0.08);
+}

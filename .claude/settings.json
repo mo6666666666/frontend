@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 30 npx next dev)",
+      "Bash(timeout 60 node_modules/.bin/next dev)",
+      "Bash(xargs grep:*)",
+      "Bash(ls -la /c/Users/莫sir/OneDrive/桌面/test/pages/*.tsx /c/Users/莫sir/OneDrive/桌面/test/pages/*.ts)",
+      "Bash(yarn --version)",
+      "Read(//c/Users/莫sir/OneDrive/桌面/**)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
