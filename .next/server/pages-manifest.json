@@ -1,8 +1,0 @@
-{
-  "/_app": "pages/_app.js",
-  "/_error": "pages/_error.js",
-  "/_document": "pages/_document.js",
-  "/api/chat/message": "pages/api/chat/message.js",
-  "/": "pages/index.js",
-  "/api/conversations": "pages/api/conversations.js"
-}
